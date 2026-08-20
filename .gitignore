@@ -1,0 +1,37 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+
+# Secrets
+.env
+.env.*
+!.env.example
+
+DB_HOST=localhost
+DB_PORT=3306
+DB_NAME=marketing_db
+DB_USER=root
+DB_PASSWORD=your_password_here
+
+# VS Code
+.vscode/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Temporary files
+*.tmp
+*.temp
+*.log
+
+# Python build files
+build/
+dist/
+*.egg-info/
